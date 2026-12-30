@@ -18,3 +18,12 @@ nav{position:fixed;right:12px;top:40%;z-index:2;display:grid;gap:10px}nav button
 #range{max-width:none;background:#121214;padding:60px max(20px,calc(50% - 540px))}
 
 article img{height:auto}
+.page{max-width:900px;margin:auto;padding:18px;text-align:center}.top{display:flex;justify-content:space-between;align-items:center}.page h1{font-size:clamp(42px,9vw,80px)}
+.films{display:flex;flex-wrap:wrap;gap:16px;justify-content:center}.films video{width:min(100%,360px);aspect-ratio:9/16;border-radius:14px;border:1px solid var(--c)}
+.frames{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:28px 0}.frames img{width:100%;border-radius:8px}
+
+.block{background:#121214;padding:56px max(16px,calc(50% - 540px)) 0;text-align:center}
+.reel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}.reel figure{margin:0;flex:0 0 min(72vw,300px);scroll-snap-align:center}.reel video{width:100%;aspect-ratio:9/16;border-radius:14px}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.shots img{width:100%;height:auto;display:block;border-radius:8px;transition:transform .3s}.shots a:hover img{transform:scale(1.04)}
+.page .live{height:min(65vh,560px);cursor:grab;touch-action:none;border-bottom:3px solid var(--c);background:radial-gradient(circle,#3a3a3e,transparent 70%)}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 28px}.trio img{width:100%;height:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px}
